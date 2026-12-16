@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
+PackageIdentifier: Resline.ReslineCli
+PackageVersion: 0.1.0-rc.2
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: resline-cli.exe
+  PortableCommandAlias: resline-cli
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/resline-networks/resline-cli/releases/download/v0.1.0-rc.2/resline-cli-windows-x64.zip
+  InstallerSha256: E0688B328D8AA263B49876E7F2F3A8B6AE1E901AEBDA6E136221368EBD217F46
+- Architecture: arm64
+  InstallerUrl: https://github.com/resline-networks/resline-cli/releases/download/v0.1.0-rc.2/resline-cli-windows-arm64.zip
+  InstallerSha256: 3B5DEE4C97BBD723F8E8EB19D81461878FBD981720F85AB7438C5FFE591B35A3
+ManifestType: installer
+ManifestVersion: 1.9.0
